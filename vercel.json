@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/rest/oauth2-credential/callback",
+      "destination": "https://b390dcbab2ae.ngrok-free.app/rest/oauth2-credential/callback",
+      "permanent": false
+    }
+  ]
+}
